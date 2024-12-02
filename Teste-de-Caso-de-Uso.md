@@ -780,3 +780,341 @@ O professor deve possuir cadastro no sistema.
 ![image](https://github.com/user-attachments/assets/7005ef25-3b84-437c-8a4c-b7da1f3c1725)
 
 
+
+# Tabela Cenário: E7 - Adicionar Entidade
+
+![image](https://github.com/user-attachments/assets/c51dbd8a-5d9f-4402-9b15-0b6301772801)
+
+
+# Tabela Decisão: E7 - Adicionar Entidade
+
+![image](https://github.com/user-attachments/assets/da576114-a7fe-40d0-bd36-fbf20b74e8d9)
+
+
+# Casos de Teste: E7 - Adicionar Entidade
+
+
+
+
+## Identificador do Teste:
+**Text01**
+
+## Descrição:
+Registro bem-sucedido de uma entidade.
+
+## Pré-condições:
+A entidade não possui cadastro no sistema.
+
+## Ações do Usuário:
+1. O usuário preenche os dados da entidade com informações válidas.
+2. O usuário garante que todos os campos obrigatórios estão preenchidos corretamente.
+
+## Pós-condições:
+1. O cadastro da entidade é realizado com sucesso.
+
+## Critérios de Sucesso:
+1. O usuário não insere dados inválidos.
+2. Todos os campos obrigatórios são preenchidos.
+3. O sistema registra corretamente a entidade.
+
+---
+
+### Teste Realizado:
+- Preenchimento de dados válidos e obrigatórios para o cadastro de uma nova entidade.
+
+![image](https://github.com/user-attachments/assets/9ba76cdb-b1a6-4be6-9749-9059b22565e1)
+
+
+
+---
+
+### Resultado:
+- **Sucesso:** O cadastro da entidade foi realizado com sucesso.
+
+![image](https://github.com/user-attachments/assets/4bfd4878-2126-49dd-9bd0-4f986d74a907)
+
+
+## Identificador do Teste:
+**Text02**
+
+## Descrição:
+Registro mal sucedido de entidade.
+
+## Pré-condições:
+A entidade não possuir cadastro.
+
+## Ações do usuário:
+1. O usuário preenche os dados da entidade.
+2. O usuário insere o valor inválido "dssd" no campo CNPJ.
+
+## Pós-condições:
+1. O cadastro não é realizado.
+
+## Critérios de sucesso:
+1. O sistema não finaliza o cadastro devido ao dado inválido.
+
+## Teste:
+Inserir o texto "dssd" no campo CNPJ.
+
+![image](https://github.com/user-attachments/assets/1501b36d-de76-4eaa-98c5-fbcb05798acf)
+
+
+## Resultado:
+**Falha**: O cadastro foi realizado mesmo com o valor inválido.
+
+![image](https://github.com/user-attachments/assets/468814d2-8a30-46ea-8741-2f730f135497)
+
+
+## Identificador do Teste:
+**Text03**
+
+## Descrição:
+Registro mal-sucedido de entidade.
+
+## Pré-condições:
+A entidade não possuir cadastro.
+
+## Ações do usuário:
+1. O usuário preenche os dados da entidade.
+2. O usuário deixa o campo obrigatório de CNPJ em branco.
+
+## Pós-condições:
+1. O cadastro não é realizado.
+
+## Critérios de sucesso:
+1. O sistema não finaliza o cadastro devido ao campo obrigatório não preenchido.
+
+## Teste:
+Deixar o campo do CNPJ em branco.
+
+![image](https://github.com/user-attachments/assets/8c70cf98-4333-4d6c-919c-da4fc15c33d0)
+
+
+## Resultado:
+**Falha**: Mesmo com o campo obrigatório em branco, o cadastro foi realizado.
+
+![image](https://github.com/user-attachments/assets/198e889c-99a4-40af-b72d-0521b1646305)
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+# Tabela Cenário: E8 - Buscar Entidade
+
+![image](https://github.com/user-attachments/assets/4fb98d40-2a5e-4f9d-8288-62399f650a97)
+
+---
+
+# Tabela Decisão: E8 - Buscar Entidade
+
+![image](https://github.com/user-attachments/assets/69abb590-e234-4213-a298-9bb6502bbcd5)
+
+
+
+# Casos de Teste: E8 - Buscar Entidade
+
+## Identificador do Teste:
+**Text01**
+
+## Descrição:
+O secretário faz uma busca de entidade bem-sucedida.
+
+## Pré-condições:
+A entidade possuir cadastro.
+
+## Ações do usuário:
+1. O usuário realiza a busca inserindo o nome da entidade e/ou seu registro CNPJ.
+2. O usuário seleciona a opção **Buscar**.
+
+## Pós-condições:
+1. O sistema exibe a entidade.
+
+## Critérios de sucesso:
+1. O usuário digitar um nome da entidade ou registro CNPJ que estejam registrados.
+2. O sistema mostrar a entidade pesquisada.
+
+## Teste:
+Buscar entidade já registrada "Gaviões".
+
+
+![image](https://github.com/user-attachments/assets/0b4779ae-58d9-4bed-ac89-e3de3ac24147)
+
+## Resultado:
+**Sucesso**: A entidade foi mostrada com sucesso.
+
+
+![image](https://github.com/user-attachments/assets/e8f7890e-98cb-4807-816f-1094982267e8)
+
+
+## Identificador do teste: Text02
+### Descrição:
+O secretário faz uma busca de entidade mal-sucedida.
+
+### Pré-condições:
+A entidade não possuir cadastro.
+
+### Ações do usuário:
+O usuário realiza a busca inserindo o nome da entidade e/ou seu registro CNPJ e seleciona "Buscar".
+
+### Pós-condições:
+O sistema avisa que não encontrou a entidade.
+
+### Critérios de sucesso:
+- O usuário digitar um nome da entidade ou registro CNPJ que não esteja registrado.
+- O sistema deve notificar que não existe nenhuma entidade com esse nome.
+
+### Teste:
+Buscar entidade de nome "raposa".
+
+![image](https://github.com/user-attachments/assets/bf135deb-eee0-4b2f-9864-36291c9c01b4)
+
+
+### Resultado:
+**Falha:** A entidade "raposa" não foi encontrada, porém o sistema não notificou o usuário sobre a inexistência da entidade.
+
+
+![image](https://github.com/user-attachments/assets/92fa5bf1-554a-411f-a879-57d1f185517f)
+
+
+# Tabela Cenário: E9 – Atualizar Entidade
+
+![image](https://github.com/user-attachments/assets/fec48639-f4d9-44e3-be9f-83b2182f8720)
+
+
+# Tabela Decisão: E9 – Atualizar Entidade
+
+![image](https://github.com/user-attachments/assets/cc9cf9c1-3070-4c17-95bf-b314bb78e45c)
+
+
+
+# Casos de Teste: E9 – Atualizar Entidade
+
+## Identificador do teste: Text01
+### Descrição:
+O usuário atualiza dados da entidade com sucesso.
+
+### Pré-condições:
+A entidade possuir cadastro.
+
+### Ações do usuário:
+O usuário seleciona a entidade e atualiza o telefone 1 para “3432”.
+
+### Pós-condições:
+- Cadastro da entidade é atualizado.
+- O sistema notifica que os dados foram atualizados.
+
+### Critérios de sucesso:
+- O dado da entidade foi atualizado corretamente.
+- O usuário foi notificado do sucesso.
+
+### Teste:
+Novo telefone: “3432”
+
+
+![image](https://github.com/user-attachments/assets/d4443622-9b4d-441e-b92e-e2f8e6465a7a)
+
+### Resultado:
+**Sucesso:** Os dados foram atualizados e o sistema notificou o usuário sobre a atualização bem-sucedida.
+
+![image](https://github.com/user-attachments/assets/8759b315-98f5-4c18-8529-c72eed8d38a8)
+
+
+## Identificador do Teste: Text02
+
+### Descrição:
+O usuário quer atualizar dados de uma Entidade não cadastrada.
+
+### Pré-condições:
+Entidade não possuir cadastro.
+
+### Ações do usuário:
+O usuário busca a Entidade a ter seu cadastro atualizado com o nome "Fiel" que não possui cadastro.
+
+### Pós-condições:
+Entidade não encontrada.
+
+### Critérios de sucesso:
+- Não encontrar a Entidade.
+- O sistema notificar o usuário que a Entidade não foi encontrada.
+
+### Teste:
+Entidade não cadastrada de nome "Fiel".
+
+![image](https://github.com/user-attachments/assets/380eee0d-06e0-46f7-aee1-c6115442b6fd)
+
+
+### Resultado:
+**Falha**: Mesmo não exibindo a Entidade, o usuário não foi notificado pelo sistema.
+
+![image](https://github.com/user-attachments/assets/d1a73d11-fe23-43b4-aee1-82b57623c519)
+
+
+
+## Identificador do Teste: Text03
+
+### Descrição:
+O usuário fornece dados inválidos na atualização.
+
+### Pré-condições:
+A entidade possuir cadastro.
+
+### Ações do usuário:
+O usuário insere um valor inválido no campo CPF = “dssdfggfsd”.
+
+### Pós-condições:
+O sistema não atualiza os dados da entidade.
+
+### Critérios de sucesso:
+- O usuário não consegue atualizar os dados da entidade.
+- O usuário recebe uma notificação.
+
+### Teste realizado:
+Atualizar o campo CPF para um valor inválido.
+CPF: “dssdfggfsd”.
+
+![image](https://github.com/user-attachments/assets/3d9dcfc3-d0fb-4a4c-9d7a-25fbfef04cea)
+
+
+### Resultado:
+**Falha**: Os dados foram atualizados e o usuário não foi notificado do erro.
+
+![image](https://github.com/user-attachments/assets/74eeda02-c303-41f2-aa4e-518fc9db1c93)
+
+
+## Identificador do Teste: Text04
+
+### Descrição:
+O usuário não fornece todos os dados obrigatórios.
+
+### Pré-condições:
+A entidade possuir cadastro.
+
+### Ações do usuário:
+O usuário não insere o valor de CNPJ.
+
+### Pós-condições:
+O sistema não atualiza os dados da entidade.
+
+### Critérios de sucesso:
+- O usuário não consegue atualizar os dados da entidade.
+- O usuário recebe uma notificação sobre isso.
+
+### Teste realizado:
+O usuário deixa o campo obrigatório de CNPJ em branco.
+
+![image](https://github.com/user-attachments/assets/7cd6dfc3-ec55-4f5d-a6ef-e45e8376a072)
+
+
+
+### Resultado:
+**Falha**: O sistema atualiza os dados e não notifica o usuário do erro.
+
+![image](https://github.com/user-attachments/assets/d36b507e-94ae-4105-b51e-373ee968d4b2)
+
+
+
+
+
+
