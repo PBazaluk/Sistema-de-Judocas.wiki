@@ -1,4 +1,4 @@
-## Projeto Colaborativo com a Federação Piauiense de Judô
+## Sistema para a Federação Piauiense de Judô
 
 ***
 
